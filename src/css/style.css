@@ -1,0 +1,16 @@
+#header,
+#footer {
+    background-color: red;
+}
+
+.featured {
+    background-color: orange;
+}
+
+#footer h3 {
+    color: white;
+}
+
+#footer span {
+    color: darkred;
+}
